@@ -1,0 +1,20 @@
+{
+  "name": "schematizer",
+  "package": "schematizer",
+  "version": "1.0.0",
+  "title": "مكتبة schematizer للغة APL",
+  "description": "مكتبة schematizer للغة APL. كلمات عربية للغة APL تلف حزمة schematizer.",
+  "entry": "schematizer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "schematizer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "schematizer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-schematizer"
+}
